@@ -4,9 +4,7 @@
 
 markeX is a digital marketing and growth agency built to help Egyptian SMEs and startups stand out through distinctive brand identities, engaging content, and tailored, budget-friendly marketing strategies. We combine in-house creative execution with AI-assisted workflows to deliver measurable growth and real ROI.
 
-## Project Links
 
-* **Project Link:** [View Project](ضع-لينك-المشروع-هنا)
 
 ## Social Media Pages
 
